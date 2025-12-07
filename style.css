@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Prosto+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&display=swap');
+
+:root{
+    --bg:#0A0E18;
+    --card:#1C2742;
+    --accent:#FF5700;
+    --text:#ffffff;
+    --text-muted:#D5D3D3;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Prosto One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body{
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:12px 48px;
+}
+
+header h1{
+    font-size: 72px;
+    font-family:"Audiowide", sans-serif;
+
+}
+
+header nav ul{
+    list-style: none;
+    display: flex;
+    gap: 24px;
+}
+
+header nav ul li a{
+    display: block;
+    color: var(--text);
+    padding: 8px 12px;
+    border-radius: 12px;
+    border: 2px solid;
+    transition: all 0.4s;
+    font-size: 36px;
+    text-decoration: none;
+}
+
+header nav ul li a:hover{
+    background-color: var(--accent);
+}
+
+.hero{
+    background: url("img/секция1.avif");
+    background-size: cover;
+    padding: 20px 48px;
+}
+
+.hero div{
+    max-width: 50vw;
+    }
+
+.hero p{
+    font-size: 48px;
+}
+
+.hero h2{
+    font-size: 64px;
+     min-width: 50vw;
+}
+
+.btn{
+    background-color: var(--accent) ;
+    color: var(--text);
+    display: block;
+    padding: 8px 16px ;
+    width: fit-content;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.4s;
+}
+
+.btn:hover{
+    transform: translateY(-5px);
+}
+
+
+
